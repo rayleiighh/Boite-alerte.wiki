@@ -16,7 +16,7 @@
 - [8. Architecture et schémas](8.-Architecture-et-schémas)
 - [9. Testing](9.-Testing)
 - [10. Sécurité](10.-Sécurité)
-- [11. Hébergement - Déploiement](11.-Hébergement---Déploiement)
+- [11. Hébergement et déploiement](11.-Hébergement-et-déploiement)
 - [12. Devops - CI/CD - Outils](12.-Devops---CI-CD---Outils)
 
 ## ⚖️ Réglementation
