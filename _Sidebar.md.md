@@ -2,20 +2,17 @@
 
 ## 🏁 Introduction
 - [0. Infos de base et Liens](0.-Infos-de-base-et-Liens)
-- [15. A mettre en avant](15.-A-mettre-en-avant)
 
 ## 👥 Contexte
 - [1. Client](1.-Client)
 - [2. Projet](2.-Projet)
 
-## 📋 Gestion de projet
+## 📋 Gestion de projet - 🛠️ Technique
 - [3. Backlog](3.-Backlog)
 - [4. Intégration](4.-Intégration)
 - [5. Sprints](5.-Sprints)
-- [7. Méthodologie](7.-Méthodologie)
-
-## 🛠️ Technique
 - [6. Technologies](6.-Technologies)
+- [7. Méthodologie](7.-Méthodologie)
 - [8. Architecture / Schémas](8.-Architecture-/-Schémas)
 - [9. Testing](9.-Testing)
 - [10. Sécurité](10.-Sécurité)
@@ -27,6 +24,7 @@
 - [14. RSE](14.-RSE)
 
 ## 📦 Ressources
+- [15. A mettre en avant](15.-A-mettre-en-avant)
 - [16. Manuel d'installation](16.-Manuel-d'installation)
 - [17. Ressources](17.-Ressources)
 - [18. Résumés personnels](18.-Résumés-personnels)
