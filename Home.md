@@ -47,7 +47,7 @@ Ce projet est réalisé par des étudiants de l’**EPHEC** dans le cadre du **c
 - AKTAMIROV Khasan
 - BEN LHAJ Rayane
 - EL MAZANI Mohamed Mokhtar
-- [ZEBIRI Saâd
+- ZEBIRI Saâd
 
 ---
 
