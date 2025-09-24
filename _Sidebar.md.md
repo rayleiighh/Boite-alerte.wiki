@@ -1,5 +1,7 @@
 # 📚 Documentation du projet
 
+- [HOME](home)
+
 ## 🏁 Introduction
 - [0. Infos de base et Liens](0.-Infos-de-base-et-Liens)
 
