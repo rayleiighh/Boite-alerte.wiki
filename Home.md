@@ -16,8 +16,6 @@ Le but de ce projet est de développer une **boîte aux lettres intelligente** c
 - Différencier une **lettre** d’un **colis** (fonctionnalité en cours d’étude).
 - Permettre à l’utilisateur d’indiquer son **indisponibilité** et d’afficher un **message personnalisé** pour le facteur.
 
----
-
 ## Fonctionnalités prévues
 
 - **Capteurs connectés** pour détecter l’ouverture et l’insertion de courrier.
@@ -25,8 +23,6 @@ Le but de ce projet est de développer une **boîte aux lettres intelligente** c
 - **Notifications en temps réel** lors de la réception.
 - **Distinction lettre/colis** (objectif futur).
 - **Messages personnalisés** en cas d’absence.
-
----
 
 ## Architecture du projet
 
@@ -36,8 +32,6 @@ Le projet sera construit autour de plusieurs composants :
 - **Logiciel embarqué (Firmware)** : communication entre les capteurs et le serveur.
 - **Backend** : serveur pour stocker et gérer les données.
 - **Frontend** : interface pour l’utilisateur (application ou dashboard web).
-
----
 
 ## Équipe
 
@@ -49,18 +43,14 @@ Ce projet est réalisé par des étudiants de l’**EPHEC** dans le cadre du **c
 - EL MAZANI Mohamed Mokhtar
 - ZEBIRI Saâd
 
----
-
 ## Avancement
 
 * [x] Définition du concept
-* [ ] Choix du matériel
+* [X] Choix du matériel
 * [ ] Développement du firmware
 * [ ] Mise en place du backend
 * [ ] Création de l’interface utilisateur
 * [ ] Tests et validation
-
----
 
 ## Documentation
 
