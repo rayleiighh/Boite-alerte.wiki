@@ -50,7 +50,7 @@ Ce projet est réalisé par des étudiants de l’**EPHEC** dans le cadre du **c
 * [X] Développement du firmware
 * [X] Mise en place du backend
 * [X] Création de l’interface utilisateur
-* [ ] Tests et validation
+* [X] Tests et validation
 
 ## Documentation
 
